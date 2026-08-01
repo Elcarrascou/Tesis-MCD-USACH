@@ -18,7 +18,7 @@ export default function AnteproyectoPage() {
           </h1>
           <p className="leading-[1.8] max-w-[520px] mx-auto" style={{ fontSize: 'clamp(15px,2vw,17px)', color: '#4f4f4f' }}>
             Documento formal del anteproyecto presentado al Magíster en Ciencia de Datos de la USACH,
-            incluyendo marco teórico, hipótesis, metodología y resultados preliminares.
+            incluyendo hipótesis, objetivo general y marco teórico completo.
           </p>
         </div>
 
@@ -32,7 +32,7 @@ export default function AnteproyectoPage() {
               <span className="font-mono text-[12px] font-bold truncate" style={{ color: '#333333' }}>
                 Anteproyecto_Tesis_MCD_2026.pdf
               </span>
-              <span className="ml-auto font-mono text-[11px] font-bold flex-shrink-0" style={{ color: '#4f4f4f' }}>24 págs.</span>
+              <span className="ml-auto font-mono text-[11px] font-bold flex-shrink-0" style={{ color: '#4f4f4f' }}>19 págs.</span>
             </div>
             <object data={PDF_URL} type="application/pdf" className="w-full" style={{ height: 'min(75vh, 860px)' }}
               aria-label="Visor del anteproyecto de tesis en PDF">
@@ -78,7 +78,7 @@ export default function AnteproyectoPage() {
                 Descargar PDF
               </a>
               <p className="text-center mt-2.5 font-mono font-bold tabular-nums" style={{ fontSize: '12px', color: '#4f4f4f' }}>
-                24 páginas · 0,4 MB
+                19 páginas · 4,3 MB
               </p>
             </div>
           </div>

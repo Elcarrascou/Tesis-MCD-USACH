@@ -20,13 +20,14 @@ export const SLIDES: Slide[] = [
 ]
 
 export const ANTEPROYECTO_SECTIONS: DocSection[] = [
-  { num: '1.', title: 'Resumen y abstract',         done: true },
-  { num: '2.', title: 'Introducción e hipótesis',   done: true },
-  { num: '3.', title: 'Marco Teórico',              done: true },
-  { num: '4.', title: 'Arquitectura y metodología', done: true },
-  { num: '5.', title: 'Resultados preliminares',    done: true },
-  { num: '6.', title: 'Plan de trabajo restante',   done: true },
-  { num: '7.', title: 'Conclusiones y referencias', done: true },
+  { num: '1.', title: 'Resumen',                              done: true },
+  { num: '2.', title: 'Introducción',                         done: true },
+  { num: '3.', title: 'Hipótesis y objetivo general',         done: true },
+  { num: '4.', title: 'Marco teórico: mercados y portafolios', done: true },
+  { num: '5.', title: 'ML aplicado a predicción financiera',  done: true },
+  { num: '6.', title: 'IA aplicada a la gestión financiera',  done: true },
+  { num: '7.', title: 'Sistemas web y arquitectura',          done: true },
+  { num: '8.', title: 'Referencias bibliográficas',           done: true },
 ]
 
 export const PRESENTATION_STATS = [
