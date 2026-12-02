@@ -6,8 +6,12 @@ import { supabase } from './supabase'
 // Yahoo directo por CORS; la función actúa de proxy autenticado.
 // ════════════════════════════════════════════════════════════
 
-/** Índices de referencia que monitorea el portal. ^IPSA = benchmark de la tesis. */
-export const MARKET_INDICES = ['^IPSA', '^GSPC', '^IXIC'] as const
+/**
+ * Índices de referencia que monitorea el portal. ^GSPC = benchmark del portafolio (S&P 500,
+ * vía ETF SPY en `performance`). Yahoo dejó de servir ^IPSA (404): Chile se sigue con el
+ * ETF ECH (iShares MSCI Chile), el mismo proxy del backtesting.
+ */
+export const MARKET_INDICES = ['^GSPC', '^IXIC', '^DJI', 'ECH'] as const
 
 export interface Quote {
   symbol: string
@@ -121,7 +125,7 @@ export async function getBackendPredictions(symbol: string): Promise<BackendPred
   return res.json() as Promise<BackendPredictResponse>
 }
 
-/** Cotizaciones en vivo para una lista de símbolos (acciones e índices `^IPSA`, `^GSPC`…). */
+/** Cotizaciones en vivo para una lista de símbolos (acciones e índices `^GSPC`, `^DJI`…). */
 export async function getQuotes(symbols: string[]): Promise<QuotesResponse> {
   const { data, error } = await supabase.functions.invoke<QuotesResponse>('yahoo-finance', {
     body: { action: 'quotes', symbols },

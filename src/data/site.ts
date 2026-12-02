@@ -31,7 +31,7 @@ export const PORTAL_PROMO = {
   features: [
     { icon: '📊', label: 'Dashboard',  desc: 'KPIs, distribución de activos y top movers' },
     { icon: '🧠', label: 'Decisiones IA', desc: 'Feed con justificación y confianza' },
-    { icon: '📈', label: 'Ganancias',  desc: 'Portafolio vs benchmark IPSA (base 100)' },
+    { icon: '📈', label: 'Ganancias',  desc: 'Portafolio vs benchmark S&P 500 (SPY)' },
     { icon: '🔬', label: 'Analytics',  desc: 'Predicciones por modelo y motor LLM' },
   ],
   cta: 'Abrir Portal IA',

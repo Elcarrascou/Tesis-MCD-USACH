@@ -198,7 +198,7 @@ export default function StockAnalyzer() {
         <div className="section-tag" style={{ color: '#E37200' }}>Análisis online · Yahoo Finance</div>
         <h2 className="font-bold text-[17px] mb-1" style={{ color: '#333333' }}>Buscar y analizar un stock</h2>
         <p className="text-[13px] leading-[1.55] mb-4" style={{ color: '#4f4f4f' }}>
-          Ingresa cualquier símbolo (ej. AAPL, MSFT, NU, ^IPSA). Se descargan 6 meses de históricos
+          Ingresa cualquier símbolo (ej. AAPL, MSFT, NU, ^GSPC). Se descargan 6 meses de históricos
           desde Yahoo Finance y se aplican en línea <strong>XGBoost</strong> (señal compra/venta) y{' '}
           <strong>Random Forest</strong> (clasificación de riesgo).
         </p>

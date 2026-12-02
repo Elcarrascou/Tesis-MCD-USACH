@@ -253,7 +253,7 @@ Las 5 tablas tienen `enable row level security`. Solo usuarios `authenticated` p
 | `/portal` | `PortalDashboard` | KPIs + donut distribución + top movers + tabla posiciones |
 | `/portal/movimientos` | `PortalMovimientos` | Historial de transacciones |
 | `/portal/decisiones` | `PortalDecisiones` | Feed de decisiones IA con rationale + confianza |
-| `/portal/ganancias` | `PortalGanancias` | KPIs + LineChartCompare Portafolio vs IPSA (base 100) + detalle diario |
+| `/portal/ganancias` | `PortalGanancias` | KPIs + LineChartCompare Portafolio vs S&P 500 (SPY) + detalle diario |
 | `/portal/modelos` | `PortalModelos` | Cards con predicciones recientes por modelo |
 | `/portal/analytics` | `PortalAnalytics` | 5 gráficos cruzados: predicciones por modelo, decisiones por acción, confianza por modelo ML, distribución de señales, confianza por motor LLM |
 

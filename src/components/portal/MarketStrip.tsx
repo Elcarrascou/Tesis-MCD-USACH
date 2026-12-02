@@ -10,9 +10,10 @@ import { fmtTime } from '../../lib/format'
 // ════════════════════════════════════════════════════════════
 
 const INDEX_LABELS: Record<string, string> = {
-  '^IPSA': 'S&P IPSA',
   '^GSPC': 'S&P 500',
   '^IXIC': 'NASDAQ',
+  '^DJI': 'Dow Jones',
+  ECH: 'Chile · ECH',
 }
 
 const idxNum = new Intl.NumberFormat('es-CL', { maximumFractionDigits: 2 })

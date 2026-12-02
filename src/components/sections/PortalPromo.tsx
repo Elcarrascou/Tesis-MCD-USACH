@@ -69,7 +69,7 @@ function DashboardMock() {
       <g filter="url(#pm-shadow)">
         <rect x="108" y="140" width="257" height="180" rx="10" fill="url(#pm-card)" stroke="#009A93" strokeWidth="0.6" strokeOpacity="0.3" />
         <text x="120" y="160" fontSize="9" fontWeight="800" fill="#333333" style={{ fontFamily:'"Nunito Sans"' }}>
-          Portafolio vs Benchmark IPSA
+          Portafolio vs Benchmark S&amp;P 500
         </text>
         {/* Grid */}
         {[180, 220, 260, 300].map(y => (
@@ -96,7 +96,7 @@ function DashboardMock() {
           <line x1="0" x2="14" y1="0" y2="0" stroke="#009A93" strokeWidth="2" />
           <text x="20" y="3" fontSize="7" fontWeight="700" fill="#333" style={{ fontFamily:'"JetBrains Mono"' }}>PORTAFOLIO</text>
           <line x1="86" x2="100" y1="0" y2="0" stroke="#E37200" strokeWidth="2" strokeDasharray="3 2" />
-          <text x="106" y="3" fontSize="7" fontWeight="700" fill="#333" style={{ fontFamily:'"JetBrains Mono"' }}>IPSA</text>
+          <text x="106" y="3" fontSize="7" fontWeight="700" fill="#333" style={{ fontFamily:'"JetBrains Mono"' }}>S&amp;P 500</text>
         </g>
       </g>
 
