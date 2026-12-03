@@ -53,7 +53,7 @@ export default function PortalGanancias() {
           <div className="flex flex-wrap items-baseline justify-between gap-3 mb-2">
             <h2 className="font-bold text-[16px]" style={{ color: '#333333' }}>Curva de equity</h2>
             <span className="font-mono text-[11px] font-bold uppercase tracking-[0.08em]" style={{ color:'#4f4f4f' }}>
-              {rows.length} días hábiles desde inception
+              {rows.length} {rows.length === 1 ? 'día hábil' : 'días hábiles'} desde inception
             </span>
           </div>
           <p className="leading-[1.5] mb-4" style={{ fontSize:'13px', color:'#4f4f4f' }}>
@@ -77,7 +77,7 @@ export default function PortalGanancias() {
           <div className="flex flex-wrap items-baseline justify-between gap-3 mb-2">
             <h2 className="font-bold text-[16px]" style={{ color: '#333333' }}>Retorno acumulado vs. benchmark</h2>
             <span className="font-mono text-[11px] font-bold uppercase tracking-[0.08em]" style={{ color:'#4f4f4f' }}>
-              inception 02-ene-2026
+              inception 02-dic-2026
             </span>
           </div>
           <p className="leading-[1.5] mb-4" style={{ fontSize:'13px', color:'#4f4f4f' }}>
